@@ -5,3 +5,5 @@ __pychache__/
 .ipynb_checkpoints/
 data/
 *.pth
+data/
+
